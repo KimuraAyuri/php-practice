@@ -1,13 +1,13 @@
 <?php
 // Q1 tic-tac問題
-for($i = 1; $i <= 100; $i++){
-    if($i % 4 == 0 && $i % 5 == 0){
+for($i = 1; $i <= 100; $i++) {
+    if ($i % 4 == 0 && $i % 5 == 0) {
         echo 'tic-tac' . "\n";
-    }elseif($i % 4 == 0){
+    } elseif($i % 4 == 0) {
         echo 'tic' . "\n";
-    }elseif($i % 5 == 0){
+    } elseif($i % 5 == 0) {
         echo 'tac' . "\n";
-    }else{
+    } else {
         echo $i . "\n";
     }
 }
@@ -32,19 +32,19 @@ $personalInfos = [
 ];
 // 問題１
 foreach($personalInfos as $person){
-    if($person['name'] === 'Bさん'){
+    if($person['name'] === 'Bさん') {
         echo $person['name'] . 'の電話番号は' . $person['tel'] . 'です。' . "\n";
     }
 }
 // 問題２
 $number = 1;
-foreach($personalInfos as $person){
+foreach($personalInfos as $person) {
     echo $number . '番目の' . $person['name'] . 'のメールアドレスは' . $person['mail'] . 'で、電話番号は' . $person['tel'] . 'です。' . "\n";
     $number++;
 }
 // 問題３
 $ageList = [25, 30, 18];
-foreach($personalInfos as $person_number => $person){
+foreach($personalInfos as $person_number => $person) {
     $personalInfos[$person_number]['age'] = $ageList[$person_number];
     var_dump($person_number);
 }
